@@ -21,6 +21,8 @@ from omegaconf import OmegaConf, DictConfig
 from skimage.metrics import structural_similarity as ssim
 import cv2
 
+import utils.transport
+import utils.session
 parser = argparse.ArgumentParser()
 parser.add_argument("--ckpt", help="Path to ckpt.")
 parser.add_argument("--out_dir", help="Output directory.", type=str, required=True)
